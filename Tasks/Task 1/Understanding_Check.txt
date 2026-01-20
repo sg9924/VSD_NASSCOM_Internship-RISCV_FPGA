@@ -1,0 +1,15 @@
+1. Where is the RISC-V program located in the vsd-riscv2 repository?
+In Samples folder
+
+2. How is the program compiled and loaded into memory?
+The C program is first pre-processed, linked with any external libraries if included
+and then compiled into assemby language and then loaded/flashed into the flash memory.
+
+3. How does the RISC-V core access memory and memory-mapped IO?
+Memory is accessed via it memory address. Memory has both data and instructions.
+In case of memory mapped IO, certain set of memory addresses are assigned to hardware peripherals
+which can be accessed via those memory addresses.
+
+4. Where would a new FPGA IP block logically integrate in this system?
+An FPGA IP is just a like a peripheral which can be accessed via specific memory addresses.
+It is connected to a on-chip bus which through hich it can be accessed by the CPU.
